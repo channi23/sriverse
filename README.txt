@@ -1,0 +1,1 @@
+Open index.html or upload the contents of this folder to a static website host. Keep media/ next to index.html. Background video is muted and supports pause. Review music and artwork permissions before publishing. No external libraries required.
